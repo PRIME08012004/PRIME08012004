@@ -59,7 +59,7 @@ Contributed to **[Kestra](https://github.com/kestra-io/kestra)** — [merged PR 
 ## Tech I work with
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,nodejs,express,postgres,mongodb,prisma,docker,aws,java,spring&theme=dark" alt="React, Next.js, TypeScript, Node.js, Express, PostgreSQL, MongoDB, Prisma, Docker, AWS, Java, Spring" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,nodejs,express,postgres,mongodb,prisma,docker,python,aws,java,spring&theme=dark" alt="React, Next.js, TypeScript, Node.js, Express, PostgreSQL, MongoDB, Prisma, Docker, AWS, Java, Spring" />
 </div>
 
 ---
